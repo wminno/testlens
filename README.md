@@ -20,6 +20,11 @@ a behaviour change your tests did not catch.
 
 Stdlib only. Run: `PORT=8312 python3 app.py`.
 
+## Live
+- Landing: https://testlens.bigfloppy.net/
+- Mutate: `POST /api/mutate` (JSON body above)
+- Health: `GET /api/health`
+
 ## Use TestLens from your AI agent (MCP)
 
 `mcp_server.py` is a stdio MCP server that exposes TestLens as agent tools:
